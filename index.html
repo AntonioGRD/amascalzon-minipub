@@ -34,14 +34,14 @@
   <meta name="twitter:image" content="https://www.amscalzon.it/assets/images/copertina-amscalzon.png">
 
   <!-- Favicon & Icone per Google SERP, Mobile & Browser -->
-  <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
-  <link rel="shortcut icon" href="favicon.ico?v=2">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/images/favicon-512x512.png?v=2">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png?v=2">
-  <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96x96.png?v=2">
-  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48x48.png?v=2">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=3">
+  <link rel="shortcut icon" href="favicon.ico?v=3">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/images/favicon-512x512.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png?v=3">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96x96.png?v=3">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48x48.png?v=3">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=3">
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#0b0c10">
 
@@ -52,6 +52,8 @@
     "@type": "Restaurant",
     "@id": "https://www.amscalzon.it/#restaurant",
     "name": "Amascalzon",
+    "legalName": "Amascalzon.com S.R.L.S.",
+    "vatID": "08465231218",
     "alternateName": "Amascalzon Burger House & Pub",
     "url": "https://www.amscalzon.it",
     "logo": "https://www.amscalzon.it/assets/images/favicon-512x512.png",
@@ -887,8 +889,15 @@
 
   <footer class="footer">
     <div class="container text-center">
-      <p>&copy; 2026 AMASCALZON Pub &bull; Via Stabia 210, Sant'Antonio Abate (NA) &bull; Tel: <a
+      <p>&copy; 2026 Amascalzon.com S.R.L.S. &bull; P.IVA: 08465231218 &bull; Via Stabia 210, Sant'Antonio Abate (NA) &bull; Tel: <a
           href="tel:+393515928003" style="color:#D4AF37;">+39 351 592 8003</a></p>
+      
+      <p class="footer-legal-links">
+        <a href="privacy-cookie-policy.html">Privacy &amp; Cookie Policy</a>
+        <span>&bull;</span>
+        <button type="button" onclick="if(window.openCookieSettings) window.openCookieSettings();">Preferenze Cookie</button>
+      </p>
+
       <p
         style="margin-top: 0.75rem; font-size: 0.85rem; color: #888; display: flex; align-items: center; justify-content: center; gap: 0.4rem; flex-wrap: wrap;">
         <span>Sviluppato da</span>
@@ -912,6 +921,7 @@
   <script src="assets/js/menu-data.js"></script>
   <script src="assets/js/booking.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/cookie-banner.js"></script>
 </body>
 
 </html>

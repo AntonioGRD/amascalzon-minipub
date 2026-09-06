@@ -2261,4 +2261,209 @@ html, body { width: 100%; max-width: 100vw; overflow-x: hidden; background: #0A0
 
 .dev-credit-link:hover svg.external-icon {
   transform: translate(2px, -2px);
-}
+}
+
+/* ========================================================
+   Cookie Consent Banner & Privacy Styling
+======================================================== */
+.cookie-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translate(-50%, calc(100% + 40px));
+  width: 92%;
+  max-width: 960px;
+  background: rgba(18, 21, 28, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(234, 179, 8, 0.3);
+  border-radius: var(--radius-md);
+  padding: 22px 26px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.75), 0 0 25px rgba(234, 179, 8, 0.1);
+  z-index: 99998;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+}
+
+.cookie-banner.is-visible {
+  transform: translate(-50%, 0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cookie-banner-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.btn-cookie-close {
+  position: absolute;
+  top: -12px;
+  right: -14px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-light);
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.btn-cookie-close:hover {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: var(--danger-color);
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+.cookie-banner-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1;
+}
+
+.cookie-icon-wrapper {
+  color: var(--accent-gold);
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.cookie-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cookie-desc {
+  font-size: 0.86rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.cookie-policy-link {
+  color: var(--accent-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.cookie-policy-link:hover {
+  color: #ffffff;
+}
+
+.cookie-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn-cookie {
+  font-family: var(--font-title);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-cookie-primary {
+  background: var(--accent-gold);
+  color: #0b0c0e;
+  border: 1px solid var(--accent-gold);
+}
+
+.btn-cookie-primary:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(234, 179, 8, 0.3);
+}
+
+.btn-cookie-secondary {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid var(--border-light);
+}
+
+.btn-cookie-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-color: #94a3b8;
+}
+
+/* Footer Legal Links */
+.footer-legal-links {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: #888888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-legal-links a,
+.footer-legal-links button {
+  color: #94a3b8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: none;
+  border: none;
+  font-size: inherit;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.footer-legal-links a:hover,
+.footer-legal-links button:hover {
+  color: var(--accent-gold);
+}
+
+@media (max-width: 768px) {
+  .cookie-banner {
+    bottom: 12px;
+    width: 95%;
+    padding: 18px 16px;
+  }
+  
+  .cookie-banner-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .cookie-actions {
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+
+  .btn-cookie {
+    width: 100%;
+    text-align: center;
+    padding: 12px 16px;
+  }
+}
+
