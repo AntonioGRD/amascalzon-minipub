@@ -62,30 +62,30 @@
       let line = `${idx + 1}. *${String(item.name || '').toUpperCase()}* ➔ *${item.qty}x* (${subtotal})`;
 
       if (item.excluded && Array.isArray(item.excluded) && item.excluded.length > 0) {
-        line += `\n   ❌ _Senza: ${item.excluded.join(', ')}_`;
+        line += `\n   - _Senza: ${item.excluded.join(', ')}_`;
       }
       if (item.notes && item.notes.trim() !== '') {
-        line += `\n   📝 _Nota: ${item.notes.trim()}_`;
+        line += `\n   - _Nota: ${item.notes.trim()}_`;
       }
       return line;
     }).join('\n\n');
 
-    let msg = `🍔 *NUOVO ORDINE ASPORTO - AMASCALZON PUB*\n`;
-    msg += `━━━━━━━━━━━━━━━━━━━━━\n`;
-    msg += `👤 *Cliente:* ${nome}\n`;
-    msg += `📞 *Telefono:* ${tel}\n`;
-    msg += `🕒 *Orario Ritiro:* ${ora}\n`;
-    msg += `📍 *Sede Ritiro:* Via Stabia 210, Sant'Antonio Abate (NA)\n`;
-    msg += `━━━━━━━━━━━━━━━━━━━━━\n`;
-    msg += `📋 *DETTAGLIO ORDINE:*\n\n`;
+    let msg = `*NUOVO ORDINE ASPORTO - AMASCALZON PUB*\n`;
+    msg += `--------------------------------------\n`;
+    msg += `*Cliente:* ${nome}\n`;
+    msg += `*Telefono:* ${tel}\n`;
+    msg += `*Orario Ritiro:* ${ora}\n`;
+    msg += `*Sede Ritiro:* Via Stabia 210, Sant'Antonio Abate (NA)\n`;
+    msg += `--------------------------------------\n`;
+    msg += `*DETTAGLIO ORDINE:*\n\n`;
     msg += `${itemsLines}\n`;
-    msg += `━━━━━━━━━━━━━━━━━━━━━\n`;
+    msg += `--------------------------------------\n`;
     if (note) {
-      msg += `💬 *NOTE GENERALI:*\n_${note}_\n`;
-      msg += `━━━━━━━━━━━━━━━━━━━━━\n`;
+      msg += `*NOTE GENERALI:*\n_${note}_\n`;
+      msg += `--------------------------------------\n`;
     }
-    msg += `💰 *TOTALE DA PAGARE AL RITIRO:* *${totalFormatted}*\n`;
-    msg += `━━━━━━━━━━━━━━━━━━━━━\n`;
+    msg += `*TOTALE DA PAGARE AL RITIRO:* *${totalFormatted}*\n`;
+    msg += `--------------------------------------\n`;
     msg += `_Inviato dal sito ufficiale AMASCALZON_`;
 
     return msg;

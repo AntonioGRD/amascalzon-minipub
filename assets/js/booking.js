@@ -114,10 +114,10 @@
 
     let html = `
       <div class="menu-heading-block">
-        <h3 class="menu-white-title">MENÙ</h3>
+        <h3 class="menu-white-title">MENÙ SEDE STORICA (PUB CON CUCINA)</h3>
       </div>
       <div class="menu-top-strip">
-        <span>COPERTO 2,00 € &bull; SERVIZIO AL TAVOLO & ASPORTO WHATSAPP</span>
+        <span>SEDE DI SANT'ANTONIO ABATE (NA) &bull; COPERTO 2,00 € &bull; RITIRO AL PUB &bull; LISTINO NON APPLICABILE AL FRANCHISING</span>
       </div>
       <div class="menu-accordion-wrapper">
     `;
