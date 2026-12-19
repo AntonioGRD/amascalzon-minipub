@@ -74,7 +74,8 @@ Sito web ufficiale e portale interattivo per **AMASCALZON** (Sant'Antonio Abate,
 - **Ragione Sociale**: Amascalzon.com S.R.L.S.
 - **P.IVA**: 08465231218
 - **Indirizzo**: Via Stabia 210, 80057 Sant'Antonio Abate (NA)
-- **Telefono / WhatsApp**: +39 351 592 8003
+- **Telefono**: +39 351 592 8003
+- **WhatsApp**: +39 329 327 2738
 - **Social**: [Instagram (@amascalzonburgerhouse)](https://www.instagram.com/amascalzonburgerhouse/) | [TikTok (@amascalzonburgerhouse)](https://www.tiktok.com/@amascalzonburgerhouse)
 
 ---
